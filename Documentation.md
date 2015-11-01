@@ -1,1 +1,1 @@
-Engine2D's documentation can be found at [https://jackdalton.github.io/engine2d/docs/main](https://jackdalton.github.io/engine2d/docs/main).
+Engine2D's documentation can be found at [https://jackdalton.github.io/engine2d/main](https://jackdalton.github.io/engine2d/main).
