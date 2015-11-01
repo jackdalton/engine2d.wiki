@@ -1,3 +1,1 @@
-Engine2D's documentation is currently being worked on, and will later be generated using `JSDoc`.
-
-As of now, our only documentation is comments within the source itself.
+Engine2D's documentation can be found at [https://jackdalton.github.io/engine2d/docs/main](https://jackdalton.github.io/engine2d/docs/main).
